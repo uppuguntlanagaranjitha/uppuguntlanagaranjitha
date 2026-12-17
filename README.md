@@ -1,16 +1,36 @@
-## Hi there 👋
+# 👋 Hi, I'm Nagaranjitha!
 
-<!--
-**uppuguntlanagaranjitha/uppuguntlanagaranjitha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 I'm an **Electronics and Communication Engineering (ECE) student**.
 
-Here are some ideas to get you started:
+💻 I'm passionate about technology, programming, and learning new skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🎓 Pursuing B.Tech in Electronics and Communication Engineering.
+- 💡 Interested in software development and emerging technologies.
+- 🐍 Learning Python and SQL.
+- 🌱 Improving my programming and problem-solving skills.
+- 🔧 Working on IoT-based projects.
+- 🎯 Aspiring to become a skilled software developer.
+
+### 🛠️ Technical Skills
+- Python
+- SQL
+- HTML
+- CSS
+- Basic Programming
+
+### 📂 Projects
+- IoT Based LPG Gas Leakage Detection, Alert and Automatic Gas Cut-Off System.
+
+### 📜 Certifications & Achievements
+- SQL Certification – HackerRank.
+
+### 🎯 My Goal
+To continuously learn new technologies, improve my technical skills, and build innovative projects.
+
+### 🤝 Connect With Me
+- **GitHub:** [Your GitHub Profile](https://github.com/)
+- **LinkedIn:** [Your LinkedIn Profile](https://www.linkedin.com/)
+
+---
+⭐ *"Learning every day, growing every step!"*
